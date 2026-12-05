@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b52">
+  <meta name="description" content="Actividades de matemáticas para cuarto y quinto grado, disponibles incluso sin conexión.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Matemáticas Rurales Cáqueza</title>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark" aria-hidden="true">∑</span>
+      <span><strong>Matemáticas Rurales</strong><small>Cáqueza</small></span>
+    </a>
+    <div class="header-actions">
+      <span id="connectionStatus" class="connection" role="status"><span></span> En línea</span>
+      <button id="installButton" class="button button-quiet" hidden>Instalar</button>
+      <button id="resetButton" class="button button-quiet">Reiniciar progreso</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Aprende a tu ritmo</p>
+        <h1>Las matemáticas también viven en nuestro entorno</h1>
+        <p>Practica operaciones, fracciones, geometría, medición y resolución de problemas con actividades inspiradas en situaciones cotidianas de Cáqueza.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#grados">Empezar a practicar</a>
+          <a class="button button-secondary" href="#progreso">Ver mi progreso</a>
+        </div>
+        <p class="offline-note">Una vez cargada, la plataforma puede utilizarse sin conexión a internet.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="school">× ÷<br><span>4° + 5°</span></div>
+      </div>
+    </section>
+
+    <section id="grados" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Ruta de aprendizaje</p><h2>Selecciona tu grado</h2></div>
+        <p>Completa los temas en el orden que prefieras. Tus resultados se guardan únicamente en este dispositivo.</p>
+      </div>
+      <div class="grade-tabs" role="tablist" aria-label="Grados disponibles">
+        <button class="grade-tab active" role="tab" aria-selected="true" data-grade="4">Cuarto grado</button>
+        <button class="grade-tab" role="tab" aria-selected="false" data-grade="5">Quinto grado</button>
+      </div>
+      <div id="topicGrid" class="topic-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="progreso" class="section progress-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Seguimiento local</p><h2>Mi progreso</h2></div>
+        <p>Este resumen no corresponde a una calificación oficial. Sirve para identificar temas que conviene reforzar.</p>
+      </div>
+      <div class="progress-panel">
+        <div class="progress-ring" id="progressRing"><span id="progressPercent">0%</span><small>completado</small></div>
+        <div class="progress-details">
+          <h3>Avance general</h3>
+          <div class="bar"><span id="progressBar"></span></div>
+          <p><strong id="completedCount">0</strong> de <strong id="totalCount">6</strong> temas completados</p>
+          <p id="progressMessage">Elige un grado para comenzar tu recorrido.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section privacy">
+      <h2>Privacidad y uso responsable</h2>
+      <p>La plataforma no solicita nombres, correos, fotografías ni datos de contacto. El progreso permanece en el navegador y puede eliminarse con el botón “Reiniciar progreso”.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Prototipo académico · Ingeniería de Sistemas · UNAD</p>
+    <p>Diseñado para apoyar, no reemplazar, el acompañamiento docente.</p>
+  </footer>
+
+  <dialog id="lessonDialog" aria-labelledby="lessonTitle">
+    <form method="dialog"><button class="dialog-close" aria-label="Cerrar actividad">×</button></form>
+    <div id="lessonContent"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

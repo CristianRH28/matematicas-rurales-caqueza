@@ -1,0 +1,14 @@
+{
+  "name": "Matemáticas Rurales Cáqueza",
+  "short_name": "Mate Rural",
+  "description": "Actividades de matemáticas para cuarto y quinto grado con funcionamiento sin conexión.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf5",
+  "theme_color": "#176b52",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
